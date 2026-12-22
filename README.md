@@ -5,7 +5,7 @@
 **Juegos hechos con calma, para disfrutarse sin presión.**
 *Games made with care, to be enjoyed without pressure.*
 
-[🌐 Visita el sitio / Visit the website](https://jtrejog.github.io/stream-games-studio/)
+[🌐 Visita el sitio / Visit the website](https://streamgamestudio.com/)
 
 🇲🇽 Hecho en México · Made in Mexico
 
