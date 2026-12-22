@@ -18,7 +18,7 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px) saturate(1.4);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
 .brand{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:-.01em;text-decoration:none}
-.mark{width:32px;height:32px}
+.mark{width:32px;height:32px;flex:none}.bn{white-space:nowrap}.brand{min-width:0}
 nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
 nav a{text-decoration:none;color:var(--muted);font-size:.95rem;font-weight:500}nav a:hover{color:var(--ink)}
 .tools{display:flex;gap:.5rem;align-items:center}
@@ -69,6 +69,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.float{animation:none!important}}
 .float{animation:fl 9s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-10px)}}
 @media(max-width:900px){nav ul{display:none}.hero .w,.split,.cta{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.art{max-width:300px}}
+@media(max-width:380px){.bn{font-size:.88rem}.mark{width:28px;height:28px}.nav{gap:.5rem}.w{padding:0 1rem}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}.btn.ghost{margin:.6rem 0 0}.pill.t{display:none}}
 </style>
 </head>
@@ -77,7 +78,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
 <header><div class="w nav">
   <a class="brand" href="#top" aria-label="Stream &amp; Games Studio">
     <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3fd1"/><stop offset="1" stop-color="#e0457b"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#g)"/><path d="M8 20c4-8 8 8 16-1M8 14c4-8 8 8 16-1" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
-    <span>Stream &amp; Games</span></a>
+    <span class="bn">Stream &amp; Games Studio</span></a>
   <nav aria-label="Principal"><ul>
     <li><a href="#studio" data-i="n1">Estudio</a></li><li><a href="#values" data-i="n2">Principios</a></li><li><a href="#process" data-i="n3">Cómo trabajamos</a></li><li><a href="#contact" data-i="n4">Contacto</a></li></ul></nav>
   <div class="tools">
