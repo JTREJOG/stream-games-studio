@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stream &amp; Games Studio</title>
 <meta name="description" content="Stream & Games Studio — estudio independiente de videojuegos móviles. Independent mobile game studio.">
+<link rel="canonical" href="https://streamgamestudio.com/">
+<meta property="og:title" content="Stream &amp; Games Studio">
+<meta property="og:url" content="https://streamgamestudio.com/">
 <meta name="color-scheme" content="light dark">
 <style>
 :root{--bg:#fbfaf7;--bg2:#f2f0ea;--ink:#16151d;--muted:#5d5b6a;--line:#e3e0d8;--surface:#fff;--a:#4a3fd1;--a2:#e0457b;--a3:#12a594;--on:#fff;--r:20px}
@@ -65,6 +68,26 @@ h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.03em;line-height:1.1;margin
 footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted);font-size:.93rem}
 .fg{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
 .fl{display:flex;gap:1.4rem;flex-wrap:wrap}.fl a{text-decoration:none}.fl a:hover{color:var(--ink);text-decoration:underline}
+
+.code{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.win{background:#12111a;color:#e8e6f5;border-radius:18px;border:1px solid #2a2837;box-shadow:0 30px 60px rgba(30,20,100,.25);overflow:hidden}
+.win .bar{display:flex;gap:7px;align-items:center;padding:.8rem 1rem;border-bottom:1px solid #2a2837;font:600 .78rem ui-monospace,monospace;color:#8e8ba3}
+.win .bar i{width:11px;height:11px;border-radius:50%;background:#3a3750}.win .bar i:nth-child(1){background:#ff6b8a}.win .bar i:nth-child(2){background:#ffc86b}.win .bar i:nth-child(3){background:#4fd6c3}.win .bar span{margin-left:.6rem}
+pre{margin:0;padding:1.3rem 1.4rem;font:500 .95rem/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;counter-reset:l}
+pre .ln{display:block;opacity:0;transform:translateX(-6px);animation:ln .5s forwards;white-space:pre}
+pre .ln:before{counter-increment:l;content:counter(l);display:inline-block;width:1.8em;margin-right:1.1em;text-align:right;color:#4f4c66}
+@keyframes ln{to{opacity:1;transform:none}}
+.k{color:#ff7aa8}.t{color:#4fd6c3}.s{color:#ffc86b}.c{color:#6e6b88}.m{color:#9d90ff}
+.caret{display:inline-block;width:8px;height:1.1em;background:#9d90ff;vertical-align:-.2em;animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}.chips span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.35rem .9rem;font:600 .85rem ui-monospace,monospace}
+.soon{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:clamp(1.8rem,4vw,3.2rem);position:relative;overflow:hidden}
+.badge{display:inline-flex;gap:.5rem;align-items:center;background:color-mix(in srgb,var(--a) 14%,transparent);color:var(--a);font:700 .8rem/1 inherit;letter-spacing:.1em;text-transform:uppercase;padding:.5rem .8rem;border-radius:999px}
+.badge:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;animation:bl 1.6s steps(2) infinite}
+.ph2{aspect-ratio:9/16;max-height:420px;margin:auto;border-radius:34px;border:2px dashed var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--a) 18%,var(--surface)),color-mix(in srgb,var(--a2) 14%,var(--surface)),color-mix(in srgb,var(--a3) 16%,var(--surface)));background-size:200% 200%;animation:sh 8s ease-in-out infinite;display:grid;place-items:center;width:min(100%,236px)}
+@keyframes sh{50%{background-position:100% 100%}}
+.ph2 svg{opacity:.6}
+@media(max-width:900px){.code,.soon{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){pre .ln{opacity:1;transform:none;animation:none}.caret,.badge:before,.ph2{animation:none}}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.float{animation:none!important}}
 .float{animation:fl 9s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-10px)}}
@@ -80,7 +103,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
     <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3fd1"/><stop offset="1" stop-color="#e0457b"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#g)"/><path d="M8 20c4-8 8 8 16-1M8 14c4-8 8 8 16-1" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
     <span class="bn">Stream &amp; Games Studio</span></a>
   <nav aria-label="Principal"><ul>
-    <li><a href="#studio" data-i="n1">Estudio</a></li><li><a href="#values" data-i="n2">Principios</a></li><li><a href="#process" data-i="n3">Cómo trabajamos</a></li><li><a href="#contact" data-i="n4">Contacto</a></li></ul></nav>
+    <li><a href="#studio" data-i="n1">Estudio</a></li><li><a href="#code" data-i="n5">Código</a></li><li><a href="#values" data-i="n2">Principios</a></li><li><a href="#process" data-i="n3">Cómo trabajamos</a></li><li><a href="#contact" data-i="n4">Contacto</a></li></ul></nav>
   <div class="tools">
     <button class="pill t" id="theme" type="button" aria-pressed="false" data-i="theme">Oscuro</button>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
@@ -92,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
   <h1><span data-i="h1a">Juegos que se sienten</span> <em data-i="h1b">bien en la mano.</em></h1>
   <p class="lead" data-i="lead">Somos un estudio independiente que crea juegos móviles cuidados al detalle: claros, accesibles y pensados para disfrutarse sin presiones.</p>
   <a class="btn" href="#contact" data-i="cta1">Hablemos</a><a class="btn ghost" href="#values" data-i="cta2">Nuestros principios</a>
-  <div class="stats"><div><b>100%</b><span data-i="s1">Diseño y arte propios</span></div><div><b>ES · EN</b><span data-i="s2">Pensado para dos idiomas</span></div><div><b>Android · iOS</b><span data-i="s3">Móvil primero</span></div></div>
+  <div class="stats"><div><b>100%</b><span data-i="s1">Diseño y arte propios</span></div><div><b>ES · EN</b><span data-i="s2">Pensado para dos idiomas</span></div><div><b>Android</b><span data-i="s3">Móvil primero</span></div></div>
  </div>
  <svg class="art float" viewBox="0 0 400 400" role="img" aria-label="" aria-hidden="true">
   <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3fd1"/><stop offset="1" stop-color="#7b6bff"/></linearGradient><linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e0457b"/><stop offset="1" stop-color="#ff9a6b"/></linearGradient><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12a594"/><stop offset="1" stop-color="#6be7d2"/></linearGradient></defs>
@@ -108,7 +131,16 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
  <p class="quote" data-i="q">Creemos que un buen juego respeta el tiempo y la inteligencia de quien juega. Por eso hacemos pocos juegos, y los hacemos bien.</p>
 </div></section>
 
-<section id="values"><div class="w">
+
+<section id="code"><div class="w code reveal">
+ <div><span class="eyebrow" data-i="e4">Hecho a mano</span><h2 data-i="h2e">Código limpio detrás de cada juego.</h2>
+ <p class="sub" style="margin-bottom:0" data-i="sub4">Programamos nuestros juegos en C#, cuidando que sean rápidos, estables y fáciles de mejorar.</p>
+ <div class="chips" aria-label="Tecnologías"><span>C#</span><span>Android</span></div></div>
+ <div class="win" role="img" aria-label="Fragmento ilustrativo de código en C#"><div class="bar"><i></i><i></i><i></i><span>Studio.cs</span></div>
+<pre aria-hidden="true"><span class="ln" style="animation-delay:.1s"><span class="c">// Lo que prometemos, en código</span></span><span class="ln" style="animation-delay:.4s"><span class="k">public class</span> <span class="t">Studio</span> : <span class="t">IStudio</span></span><span class="ln" style="animation-delay:.7s">{</span><span class="ln" style="animation-delay:1s">    <span class="k">public</span> <span class="k">string</span> <span class="m">Name</span> = <span class="s">"Stream &amp; Games Studio"</span>;</span><span class="ln" style="animation-delay:1.3s">    <span class="k">public</span> <span class="t">Pace</span> <span class="m">Play</span> = <span class="t">Pace</span>.<span class="m">Yours</span>;</span><span class="ln" style="animation-delay:1.6s">    <span class="k">public</span> <span class="k">bool</span> <span class="m">Accessible</span> = <span class="k">true</span>;</span><span class="ln" style="animation-delay:1.9s">    <span class="k">public</span> <span class="k">bool</span> <span class="m">PrivacyFirst</span> = <span class="k">true</span>;</span><span class="ln" style="animation-delay:2.2s"></span><span class="ln" style="animation-delay:2.5s">    <span class="k">public</span> <span class="t">Game</span> <span class="m">Next</span>() =&gt; <span class="k">new</span>(</span><span class="ln" style="animation-delay:2.8s">        <span class="m">quality</span>: <span class="t">Quality</span>.<span class="m">Careful</span>,</span><span class="ln" style="animation-delay:3.1s">        <span class="m">pressure</span>: <span class="t">Pressure</span>.<span class="m">None</span>);</span><span class="ln" style="animation-delay:3.4s">}<span class="caret"></span></span></pre></div>
+</div></section>
+
+<section id="values" class="alt"><div class="w">
  <div class="reveal"><span class="eyebrow" data-i="e2">Principios</span><h2 data-i="h2b">Lo que prometemos en cada juego</h2>
  <p class="sub" data-i="sub2">Tres ideas que guían cada decisión de diseño, de arte y de negocio.</p></div>
  <div class="grid">
@@ -117,7 +149,14 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
   <div class="card reveal"><div class="ic" style="background:var(--a3)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3 data-i="c3t">Tu privacidad primero</h3><p data-i="c3p">Pedimos solo los datos indispensables y explicamos con claridad cuáles son y para qué sirven.</p></div>
  </div></div></section>
 
-<section id="process" class="alt"><div class="w">
+
+<section id="next" class="alt"><div class="w"><div class="soon reveal">
+ <div><span class="badge" data-i="bd">Próximamente</span><h2 data-i="h2f" style="margin-top:1.2rem">Nuestro primer juego se está cocinando.</h2>
+ <p class="sub" style="margin-bottom:0" data-i="sub5">Todavía no podemos contar más. Cuando llegue el momento, lo verás aquí primero.</p></div>
+ <div class="ph2" role="img" aria-label=""><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+</div></div></section>
+
+<section id="process"><div class="w">
  <div class="reveal"><span class="eyebrow" data-i="e3">Cómo trabajamos</span><h2 data-i="h2c">De la idea a tus manos</h2>
  <p class="sub" data-i="sub3">Un proceso corto, con pruebas reales y personas reales en cada etapa.</p></div>
  <div class="steps reveal">
@@ -129,7 +168,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
 
 <section id="contact"><div class="w"><div class="cta reveal">
  <div><h2 data-i="h2d">¿Quieres jugar primero?</h2><p data-i="ctap">Estamos preparando nuestro primer lanzamiento. Escríbenos y te avisamos cuando haya algo que probar, o si quieres colaborar con nosotros.</p>
- <span class="btn" data-i="soon" style="cursor:default">Pronto abriremos un canal de contacto</span></div>
+ <a class="btn" href="mailto:contacto@streamgamestudio.com">contacto@streamgamestudio.com</a></div>
  <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="#7b6bff" opacity=".9"/><circle cx="110" cy="60" r="44" fill="#ff7aa8" opacity=".85"/><circle cx="150" cy="60" r="30" fill="#4fd6c3" opacity=".9"/></svg>
 </div></div></section>
 </main>
@@ -138,8 +177,8 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
  <div class="fl"><a href="#top" data-i="ft">Volver arriba</a></div>
 </div></footer>
 <script>
-const T={es:{skip:"Saltar al contenido",n1:"Estudio",n2:"Principios",n3:"Cómo trabajamos",n4:"Contacto",theme:"Oscuro",eyebrow:"Estudio independiente de videojuegos",h1a:"Juegos que se sienten",h1b:"bien en la mano.",lead:"Somos un estudio independiente que crea juegos móviles cuidados al detalle: claros, accesibles y pensados para disfrutarse sin presiones.",cta1:"Hablemos",cta2:"Nuestros principios",s1:"Diseño y arte propios",s2:"Pensado para dos idiomas",s3:"Móvil primero",e1:"El estudio",h2a:"Pequeños por elección, cuidadosos por oficio.",q:"Creemos que un buen juego respeta el tiempo y la inteligencia de quien juega. Por eso hacemos pocos juegos, y los hacemos bien.",e2:"Principios",h2b:"Lo que prometemos en cada juego",sub2:"Tres ideas que guían cada decisión de diseño, de arte y de negocio.",c1t:"Jugar sin presión",c1p:"Sin trucos para enganchar de más ni cobros disfrazados. Disfrutas el tiempo que quieras y paras cuando quieras.",c2t:"Para todas las personas",c2p:"Accesibilidad desde el primer día: contraste legible, modos para daltonismo y controles cómodos en cualquier pantalla.",c3t:"Tu privacidad primero",c3p:"Pedimos solo los datos indispensables y explicamos con claridad cuáles son y para qué sirven.",e3:"Cómo trabajamos",h2c:"De la idea a tus manos",sub3:"Un proceso corto, con pruebas reales y personas reales en cada etapa.",p1t:"Explorar",p1p:"Probamos ideas rápido y nos quedamos solo con las que enganchan por buenas razones.",p2t:"Construir",p2p:"Arte, sonido y código propios, o con licencia comercial documentada.",p3t:"Probar",p3p:"Jugadores reales nos dicen qué entienden, qué disfrutan y qué sobra.",p4t:"Lanzar y cuidar",p4p:"Publicamos, escuchamos y seguimos mejorando con actualizaciones.",h2d:"¿Quieres jugar primero?",ctap:"Estamos preparando nuestro primer lanzamiento. Escríbenos y te avisamos cuando haya algo que probar, o si quieres colaborar con nosotros.",fp:"Política de privacidad",ft:"Volver arriba",soon:"Pronto abriremos un canal de contacto"},
-en:{skip:"Skip to content",n1:"Studio",n2:"Principles",n3:"How we work",n4:"Contact",theme:"Dark",eyebrow:"Independent game studio",h1a:"Games that feel",h1b:"good in your hands.",lead:"We are an independent studio making mobile games crafted down to the detail: clear, accessible and built to be enjoyed without pressure.",cta1:"Get in touch",cta2:"Our principles",s1:"Original design and art",s2:"Built for two languages",s3:"Mobile first",e1:"The studio",h2a:"Small by choice, careful by craft.",q:"We believe a good game respects the time and intelligence of the person playing it. That is why we make few games, and make them well.",e2:"Principles",h2b:"What we promise in every game",sub2:"Three ideas that guide every design, art and business decision.",c1t:"Play without pressure",c1p:"No tricks to over-hook you and no disguised charges. Enjoy it as long as you like and stop whenever you like.",c2t:"For everyone",c2p:"Accessibility from day one: readable contrast, colour-blind modes and comfortable controls on any screen.",c3t:"Your privacy first",c3p:"We ask only for the data we truly need, and explain clearly what it is and why.",e3:"How we work",h2c:"From idea to your hands",sub3:"A short process with real tests and real people at every stage.",p1t:"Explore",p1p:"We test ideas fast and keep only the ones that hook for good reasons.",p2t:"Build",p2p:"Our own art, sound and code, or commercially licensed and documented.",p3t:"Test",p3p:"Real players tell us what they understand, enjoy and what we can cut.",p4t:"Launch and care",p4p:"We publish, listen and keep improving through updates.",h2d:"Want to play first?",ctap:"We are preparing our first release. Write to us and we will let you know when there is something to try, or if you would like to collaborate.",fp:"Privacy policy",ft:"Back to top",soon:"Our contact channel opens soon"}};
+const T={es:{skip:"Saltar al contenido",n1:"Estudio",n2:"Principios",n3:"Cómo trabajamos",n4:"Contacto",n5:"Código",theme:"Oscuro",eyebrow:"Estudio independiente de videojuegos",h1a:"Juegos que se sienten",h1b:"bien en la mano.",lead:"Somos un estudio independiente que crea juegos móviles cuidados al detalle: claros, accesibles y pensados para disfrutarse sin presiones.",cta1:"Hablemos",cta2:"Nuestros principios",s1:"Diseño y arte propios",s2:"Pensado para dos idiomas",s3:"Móvil primero",e1:"El estudio",h2a:"Pequeños por elección, cuidadosos por oficio.",q:"Creemos que un buen juego respeta el tiempo y la inteligencia de quien juega. Por eso hacemos pocos juegos, y los hacemos bien.",e2:"Principios",h2b:"Lo que prometemos en cada juego",sub2:"Tres ideas que guían cada decisión de diseño, de arte y de negocio.",c1t:"Jugar sin presión",c1p:"Sin trucos para enganchar de más ni cobros disfrazados. Disfrutas el tiempo que quieras y paras cuando quieras.",c2t:"Para todas las personas",c2p:"Accesibilidad desde el primer día: contraste legible, modos para daltonismo y controles cómodos en cualquier pantalla.",c3t:"Tu privacidad primero",c3p:"Pedimos solo los datos indispensables y explicamos con claridad cuáles son y para qué sirven.",e3:"Cómo trabajamos",h2c:"De la idea a tus manos",sub3:"Un proceso corto, con pruebas reales y personas reales en cada etapa.",p1t:"Explorar",p1p:"Probamos ideas rápido y nos quedamos solo con las que enganchan por buenas razones.",p2t:"Construir",p2p:"Arte, sonido y código propios, o con licencia comercial documentada.",p3t:"Probar",p3p:"Jugadores reales nos dicen qué entienden, qué disfrutan y qué sobra.",p4t:"Lanzar y cuidar",p4p:"Publicamos, escuchamos y seguimos mejorando con actualizaciones.",h2d:"¿Quieres jugar primero?",ctap:"Estamos preparando nuestro primer lanzamiento. Escríbenos y te avisamos cuando haya algo que probar, o si quieres colaborar con nosotros.",fp:"Política de privacidad",ft:"Volver arriba",soon:"Pronto abriremos un canal de contacto",e4:"Hecho a mano",h2e:"Código limpio detrás de cada juego.",sub4:"Programamos nuestros juegos en C#, cuidando que sean rápidos, estables y fáciles de mejorar.",bd:"Próximamente",h2f:"Nuestro primer juego se está cocinando.",sub5:"Todavía no podemos contar más. Cuando llegue el momento, lo verás aquí primero."},
+en:{skip:"Skip to content",n1:"Studio",n2:"Principles",n3:"How we work",n4:"Contact",n5:"Code",theme:"Dark",eyebrow:"Independent game studio",h1a:"Games that feel",h1b:"good in your hands.",lead:"We are an independent studio making mobile games crafted down to the detail: clear, accessible and built to be enjoyed without pressure.",cta1:"Get in touch",cta2:"Our principles",s1:"Original design and art",s2:"Built for two languages",s3:"Mobile first",e1:"The studio",h2a:"Small by choice, careful by craft.",q:"We believe a good game respects the time and intelligence of the person playing it. That is why we make few games, and make them well.",e2:"Principles",h2b:"What we promise in every game",sub2:"Three ideas that guide every design, art and business decision.",c1t:"Play without pressure",c1p:"No tricks to over-hook you and no disguised charges. Enjoy it as long as you like and stop whenever you like.",c2t:"For everyone",c2p:"Accessibility from day one: readable contrast, colour-blind modes and comfortable controls on any screen.",c3t:"Your privacy first",c3p:"We ask only for the data we truly need, and explain clearly what it is and why.",e3:"How we work",h2c:"From idea to your hands",sub3:"A short process with real tests and real people at every stage.",p1t:"Explore",p1p:"We test ideas fast and keep only the ones that hook for good reasons.",p2t:"Build",p2p:"Our own art, sound and code, or commercially licensed and documented.",p3t:"Test",p3p:"Real players tell us what they understand, enjoy and what we can cut.",p4t:"Launch and care",p4p:"We publish, listen and keep improving through updates.",h2d:"Want to play first?",ctap:"We are preparing our first release. Write to us and we will let you know when there is something to try, or if you would like to collaborate.",fp:"Privacy policy",ft:"Back to top",soon:"Our contact channel opens soon",e4:"Handcrafted",h2e:"Clean code behind every game.",sub4:"We build our games in C#, keeping them fast, stable and easy to improve.",bd:"Coming soon",h2f:"Our first game is in the oven.",sub5:"We cannot say more yet. When the time comes, you will see it here first."}};
 const R=document.documentElement;let L="es";
 function setL(l){L=l;R.lang=l;localStorage.setItem("l",l);document.querySelectorAll("[data-i]").forEach(e=>e.textContent=T[l][e.dataset.i]);document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));setTh(R.dataset.theme||"light")}
 function setTh(t){R.dataset.theme=t;const b=document.getElementById("theme");b.setAttribute("aria-pressed",t==="dark");b.textContent=t==="dark"?(L==="es"?"Claro":"Light"):(L==="es"?"Oscuro":"Dark")}
